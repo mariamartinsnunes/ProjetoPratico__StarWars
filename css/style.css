@@ -1,0 +1,772 @@
+*{
+    box-sizing: border-box;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url(../img/fundo.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+
+@font-face {
+    font-family: 'StarWars';
+    src: url(../font/Starjhol.ttf);
+}
+
+
+@font-face {
+    font-family: 'StarWars2';
+    src: url(../font/Starjedi.ttf);
+}
+
+
+/*------------------------------------------------------------------*/
+
+
+#menu-principal{
+    padding: 0px 70px;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(16, 16, 16);
+    border-radius: 0px 0px 10px 10px;
+}
+
+#itens-menu #ulPrincipal{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(16, 16, 16);
+}
+
+#ulPrincipal a{
+    font-size: 20px;
+    font-family: monospace;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+#ulExplorar{
+    background-color: rgb(16, 16, 16); 
+    border: 1px solid #ffe81f; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5); 
+    border-radius: 10px; 
+    z-index: 1050; 
+}
+
+.dropdown-menu a.dropdown-item:hover{
+    background-color: rgb(40, 40, 40); 
+    color: #efeddf59; 
+}
+
+.navbar-collapse{
+    width: 200px;
+}
+
+.navbar-collapse.show{
+    background-color: rgb(16, 16, 16);
+    position: absolute;
+    top: 100%;
+    left: 20px;
+    z-index: 1000;
+}
+
+.navbar-collapse.collapsing{
+    background-color: rgb(16, 16, 16);
+    -webkit-transition: none;
+    transition: none;
+}
+
+
+.iconeStarWars{
+    font-size: 30px;
+    font-family: 'StarWars';
+    text-align: center;
+    justify-content: right;
+    color: #FFE81F;
+}
+
+
+/*--------------------------------------------------------------------------*/
+
+
+.msg-titulo{
+    margin-top: 70px;
+    font-size: 40px;
+    font-family: 'StarWars2';
+    text-align: center;
+    justify-content: center;
+    color: white;
+}
+
+#titulo{
+    font-size: 120px;
+    font-family: 'StarWars';
+    text-align: center;
+    justify-content: center;
+    color: #FFE81F;
+}
+
+
+/*--------------------------------------------------------------------------*/
+
+ 
+#msg-inicio{
+    background-image: url(../img/circulo.png);
+    background-size: contain; 
+    background-repeat: no-repeat;
+    background-position: center;
+
+    position: relative;
+    margin-top: 80px;
+    width: 100vw;
+    height: 70vw;
+} 
+
+#msg-inicio .centralizar{
+    box-sizing: border-box;
+    position: absolute;
+    top: 50%;
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    width: 50%;
+    padding: 1rem;
+
+    text-align: center;
+    color: white;
+}
+
+#msg-inicio p{
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+#msg-inicio h3{
+    font-family: 'StarWars2';
+    font-size: 20px;
+    margin: 50px 0px;
+}
+
+#msg-inicio .cor{
+    color: #ffde39;
+}
+
+
+/*--------------------------------------------------------------------------*/
+
+
+.container-informacoes{
+    margin-top: 150px;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.6), white);
+    border-radius: 30px 30px 0 0;
+}
+
+.container-informacoes a{
+    color: white;
+    text-decoration: none;
+}
+
+.container-informacoes .subtitulo-container{
+    padding-top: 120px;
+    font-size: 40px;
+    font-family: 'StarWars2';
+    color: rgb(16, 16, 16);
+    text-align: center;
+    justify-content: center;
+}
+
+.info{
+    width: 100%;
+    padding: 60px 130px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.info-opcao{
+    margin: 0px 4px;
+    width: 220px;
+    height: 280px;
+    background-color: rgb(16, 16, 16);
+    border-radius: 40px;
+
+    display: flex; 
+    align-items: center;
+    flex-direction: column; 
+    justify-content: center;
+
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.info-opcao:hover {
+    transform: translateY(-20px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.7);
+}
+
+
+.info-opcao img{
+    width: 200px;
+    justify-content: center;
+}
+
+.info-opcao p{
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    justify-content: center;
+}
+
+.info .imagem{
+    margin: 20px 0px;
+    width: 450px;
+    border-radius: 30px;
+}
+
+.info .texto{
+    color: rgb(16, 16, 16);
+    padding-left: 30px;
+}
+
+.texto h3{
+    padding: 50px 0px 20px 25px;
+    font-family: 'StarWars2';
+    font-size: 30px;
+}
+
+.texto p{
+    padding-left: 25px;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.info button{
+    width: 180px;
+    height: 38px;
+    margin-top: 20px;
+    margin-left: 25px;
+    border-radius: 20px;
+    background-color: rgb(16, 16, 16);
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+}
+
+.info button:hover{
+    background-color: rgba(16, 16, 16, 0.75);
+}
+
+
+.hrMain{
+    margin: 100px auto 30px auto;
+    border: none;
+    width: 80%;
+    height: 3px;
+    background-color: white;
+}
+
+
+/*--------------------------------------------------------------------------*/
+
+.section-filmes{
+    display: flex;   
+    width: 80%;
+    margin: 100px auto;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid #FFE81F;
+    border-radius: 25px;
+
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.section-filmes:hover{
+    transform: translateY(-20px);
+    box-shadow: 0px 10px 20px rgba(120, 120, 120, 0.7);
+}
+
+.imagem-filme img{
+    margin: 30px;
+    width: 250px;
+    border-radius: 25px;
+}
+
+.conteudo-filmes{
+    padding: 20px;
+    margin: 20px;
+}
+
+.conteudo-filmes h3{
+    font-family: 'StarWars2';
+    font-size: 40px;
+    color: #FFE81F;
+}
+
+.conteudo-filmes hr{
+    margin-bottom: 40px;
+    width: 80%;
+    height: 3px;
+    border: none;
+    background-color: white;
+}
+
+.conteudo-filmes p{
+    font-family: monospace;
+    font-size: 20px;
+    color: white;
+}
+
+.msg-erro-filme{
+    width: 800px;
+    height: 70px;
+    background-color: rgba(16, 16, 16, 0.6);
+    border: 1px solid #FFE81F;
+    border-radius: 25px;
+
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 25px;
+    color: white;
+}
+
+
+#modal .filme-modal{
+    width: 80%;
+    height: 100%;
+    margin: auto;
+
+    border: 1px solid #FFE81F;
+    border-radius: 20px;
+    background-color: rgb(16, 16, 16);
+    color: white;
+}
+
+.filme-modal .btn-close{
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.filme-modal .imagemFilme{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.filme-modal .imagemFilme img{
+    width: 350px;
+    border-radius: 10px;
+    margin: 20px 0px;
+}
+
+.filme-modal .conteudoFilme{
+    margin: 20px;
+}
+
+.filme-modal .conteudoFilme h3{
+    font-family: 'StarWars2';
+    font-size: 25px;
+    color: #FFE81F;
+}
+
+.filme-modal hr{
+    height: 3px;
+    border: none;
+    background-color: white;
+}
+
+.filme-modal .conteudoFilmes p{
+    font-family: monospace;
+    font-weight: bold;
+}
+
+
+/*--------------------------------------------------------------------------*/
+
+
+footer{
+    background-color: rgb(16, 16, 16);
+    border-radius: 10px 10px 0px 0px;
+    padding: 20px 10px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+}
+
+
+/*------------------------------------------------------------------*/
+
+
+@media (max-width: 1200px){
+    .info .imagem{
+        width: 420px;
+    }
+
+    .texto h3{
+        padding: 10px 20px;
+        font-size: 25px;
+    }
+
+    .texto p{
+        padding: 0px 20px;
+        font-size: 18px;
+    }
+
+    .info button{
+        width: 150px;
+        height: 30px;
+        margin-top: 0px;
+        margin-left: 20px;
+        font-size: 15px;
+    }
+
+    .conteudo-filmes h3{
+        font-size: 32px;
+    }
+}
+
+
+@media (max-width: 1100px){
+    #msg-inicio p{
+        font-family: monospace;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    #msg-inicio h3{
+        font-family: 'StarWars2';
+        font-size: 18px;
+        margin: 50px 0px;
+    }
+
+    .info{
+        padding: 60px 70px 50px 70px;
+    }
+}
+
+
+@media (max-width: 1000px) {
+    #msg-inicio{
+        background-size: contain; 
+        background-repeat: no-repeat;
+        background-position: center;
+
+        margin-top: 30px;
+        width: 100vw;
+        height: 120vw;
+    } 
+
+    #msg-inicio .centralizar{
+        left: 50%; 
+        transform: translate(-50%, -50%); 
+        width: 62%;
+    }
+    
+    .container-informacoes .subtitulo-container{
+        font-size: 30px;
+    }
+
+    .info{
+        padding: 60px 20px 50px 20px;
+    }
+
+    .info-opcao{
+        width: 180px;
+        height: 230px;
+    }
+
+    .info-opcao img{
+        width: 160px;
+    }
+
+    .info-opcao p{
+        font-size: 15px;
+    }
+}
+
+
+@media (max-width: 1000px){
+    #itens-menu #ulPrincipal{
+        align-items: flex-start; 
+        width: 90%; 
+        padding-left: 25px;
+        padding-bottom: 20px;
+        background-color: rgb(16, 16, 16); 
+    }
+
+    #itens-menu .nav-item{
+        margin-bottom: 0px; 
+    }
+
+}
+
+
+@media (max-width: 900px){
+    .info .imagem{
+        width: 380px;
+    }
+
+    .texto h3{
+        padding: 10px;
+        font-size: 20px;
+    }
+
+    .texto p{
+        padding: 0px 10px;
+        font-size: 15px;
+    }
+
+    .info button{
+        margin-left: 10px;
+        font-size: 14px;
+    }
+
+    .section-filmes{
+        display: flex;   
+        align-items: center;
+        flex-direction: column; 
+        justify-content: center;
+    }
+
+    .conteudo-filmes{
+        margin: 20px;
+    }
+
+    .conteudo-filmes h3{
+        font-size: 35px;
+    }
+
+    .conteudo-filmes p{
+        font-size: 20px;
+    }
+}
+
+
+@media (max-width: 800px){
+    .msg-titulo{
+        margin-top: 70px;
+        font-size: 30px;
+    }
+
+    #titulo{
+        font-size: 80px;
+    }
+
+    #msg-inicio p{
+        font-size: 18px;
+    }
+
+    #msg-inicio h3{
+        font-size: 18px;
+        margin: 20px 0px;
+    }
+
+    .info{
+        margin: auto;
+        width: 70%;
+        flex-wrap: wrap;
+    }
+
+    .info-opcao{
+        margin-bottom: 30px;
+    }
+
+    .texto h3{
+        padding: 10px 0px;
+        font-size: 25px;
+    }
+
+    .texto p{
+        padding: 5px 0px;
+        font-size: 18px;
+    }
+
+    .info button{
+        width: 150px;
+        height: 30px;
+        margin-top: 0px;
+        margin-left: 0px;
+        font-size: 15px;
+    }
+
+    .conteudo-filmes h3{
+        font-size: 30px;
+    }
+
+    .conteudo-filmes p{
+        font-size: 18px;
+    }
+}
+
+
+@media (max-width: 650px) {
+    .iconeStarWars{
+        font-size: 24px;
+    }
+
+    #menu-principal{
+        padding: 0px 20px;
+    }
+
+    .lupa img{
+        width: 25px;
+    }
+
+    .msg-titulo{
+        margin-top: 70px;
+        font-size: 28px;
+    }
+
+    #titulo{
+        text-align: center;
+        font-size: 65px;
+    }
+
+    #msg-inicio{
+        background-image: none;
+        margin-top: 30px;
+    } 
+
+    #msg-inicio .centralizar{ 
+        width: 90%;
+    }
+
+    .container-informacoes .subtitulo-container{
+        font-size: 26px;
+    }
+
+    .info{
+        padding: 60px 20px 50px 20px;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .info-opcao{
+        width: 220px;
+        height: 300px;
+    }
+
+    .info-opcao img{
+        width: 200px;
+    }
+
+    .info-opcao p{
+        font-size: 18px;
+    }
+
+    .info .imagem{
+        width: 400px;
+    }
+
+    .texto h3{
+        padding: 10px 20px;
+        font-size: 20px;
+    }
+
+    .texto p{
+        padding: 0px 20px;
+        font-size: 15px;
+    }
+
+    .info button{
+        width: 120px;
+        height: 30px;
+        margin-top: 0px;
+        margin-left: 20px;
+        font-size: 12px;
+    }
+
+    .conteudo-filmes h3{
+        font-size: 28px;
+    }
+
+    .conteudo-filmes p{
+        font-size: 16px;
+    }
+
+    footer{
+        font-size: 15px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .msg-titulo{
+        margin-top: 70px;
+        font-size: 20px;
+    }
+
+    #titulo{
+        text-align: center;
+        font-size: 60px;
+        padding: 10px;
+    }
+
+    #msg-inicio p{
+        font-size: 15px;
+    }
+
+    #msg-inicio h3{
+        font-size: 15px;
+        margin: 20px 0px;
+    }
+
+    .container-informacoes .subtitulo-container{
+        font-size: 24px;
+        padding: 120px 10px 0px 10px;
+    }
+
+    .info .imagem{
+        margin: 30px 0px;
+        width: 300px;
+    }
+
+    .conteudo-filmes h3{
+        font-size: 25px;
+    }
+
+    .conteudo-filmes p{
+        font-size: 15px;
+    }
+
+
+    .filme-modal .imagemFilme img{
+        width: 250px;
+    }
+
+    .filme-modal .conteudoFilme{
+        margin: 5px;
+    }
+
+    footer{
+        font-size: 12px;
+    }
+}

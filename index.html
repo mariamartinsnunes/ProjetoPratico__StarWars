@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="./img/icone.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <title>Star Wars</title>
+</head>
+<body>
+    <header>
+        <div id="menu-principal">
+
+            <nav class="navbar navbar-expand-lg navbar-dark">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#itens-menu" aria-controls="itens-menu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="itens-menu">
+                    <ul class="navbar-nav me-auto nav-underline" id="ulPrincipal">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./html/filmes.html">Filmes</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explorar</a>
+
+                            <ul class="dropdown-menu" id="ulExplorar">
+                                <li>
+                                    <a class="dropdown-item" href="./html/personagens.html">Personagens</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./html/especies.html">Espécies</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./html/naves.html">Naves</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./html/planetas.html">Planetas</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+
+
+        <div>
+            <h2 class="msg-titulo"> Conheça o universo de </h2>
+            <h1 id="titulo"> Star Wars </h1>
+        </div>
+    </header>
+
+
+    <main>
+        <section id="msg-inicio">
+            <div class="centralizar">
+                <h3>Há muito tempo, em uma galáxia muito, muito distante... a aventura te espera!</h3>
+
+                <p>Este é o ponto de encontro definitivo para fãs que vivem e respiram o universo Star Wars. De batalhas épicas nas estrelas a lendas sussurradas nos cantos mais remotos da Orla Exterior, nós cobrimos cada faceta desta galáxia extraordinária.</p>
+
+                <h3>Pegue seu sabre de luz e inicie a exploração. <span class="cor">que a Força esteja com você!</span></h3>
+            </div>
+        </section>
+
+
+        <section class="container-informacoes">
+            <h3 class="subtitulo-container">Aqui você vai encontrar...</h3>
+
+            <div class="info">
+                <a href="./html/personagens.html">
+                    <div class="info-opcao">
+                        <img src="./img/personagens.png" alt="Ícone para personagens">
+                        <p>Personagens</p>
+                    </div>
+                </a>
+
+                <a href="./html/especies.html">
+                    <div class="info-opcao">
+                        <img src="./img/especies.png" alt="Ícone para espécies">
+                        <p>Espécies</p>
+                    </div>
+                </a>
+
+                <a href="./html/naves.html">
+                    <div class="info-opcao">
+                        <img src="./img/naves.png" alt="Ícone para naves">
+                        <p>Naves</p>
+                    </div>
+                </a>
+
+                <a href="./html/planetas.html">
+                    <div class="info-opcao">
+                        <img src="./img/planetas.png" alt="Ícone para planetas">
+                        <p>Planetas</p>
+                    </div>
+                </a>
+            </div>
+
+
+            <div class="info">
+                <img class="imagem" src="./img/filmes.webp" alt="Poster de Star Wars">
+
+                <div class="texto">
+                    <h3>Testemunhe as batalhas que mudaram o destino da galáxia!</h3>
+
+                    <p>Reviva os duelos de sabres de luz, as perseguições de Starfighters e a luta eterna entre a Luz e a Escuridão. Cada filme é um capítulo na guerra pela liberdade ou pela dominação.</p>
+
+                    <a href="./html/filmes.html"><button>Descubra mais</button></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <strong>&copy;Maria Luiza Martins Nunes - 2025</strong>
+    </footer>
+
+
+
+    <!------------------------------------------------------------------------->
+
+    <script src="./js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,491 @@
+*{
+    box-sizing: border-box;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url(../img/fundo.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+
+@font-face {
+    font-family: 'StarWars';
+    src: url(../font/Starjhol.ttf);
+}
+
+
+@font-face {
+    font-family: 'StarWars2';
+    src: url(../font/Starjedi.ttf);
+}
+
+
+/*------------------------------------------------------------------*/
+
+
+#menu-principal{
+    padding: 0px 70px;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(16, 16, 16);
+    border-radius: 0px 0px 10px 10px;
+}
+
+#itens-menu #ulPrincipal{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(16, 16, 16);
+}
+
+#ulPrincipal a{
+    font-size: 20px;
+    font-family: monospace;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+#ulExplorar{
+    background-color: rgb(16, 16, 16); 
+    border: 1px solid #ffe81f; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5); 
+    border-radius: 10px; 
+    z-index: 1050; 
+}
+
+.dropdown-menu a.dropdown-item:hover{
+    background-color: rgb(40, 40, 40); 
+    color: #efeddf59; 
+}
+
+.navbar-collapse{
+    width: 200px;
+}
+
+.navbar-collapse.show{
+    background-color: rgb(16, 16, 16);
+    position: absolute;
+    top: 100%;
+    left: 20px;
+    z-index: 1000;
+}
+
+.navbar-collapse.collapsing{
+    background-color: rgb(16, 16, 16);
+    -webkit-transition: none;
+    transition: none;
+}
+
+
+.iconeStarWars{
+    font-size: 30px;
+    font-family: 'StarWars';
+    text-align: center;
+    justify-content: right;
+    color: #FFE81F;
+}
+
+
+
+.msg-titulo{
+    margin-top: 70px;
+    font-size: 40px;
+    font-family: 'StarWars2';
+    text-align: center;
+    justify-content: center;
+    color: white;
+}
+
+.tituloPagina{
+    font-size: 90px;
+    font-family: 'StarWars';
+    text-align: center;
+    justify-content: center;
+    color: #FFE81F;
+}
+
+
+.hrMain{
+    margin: 100px auto 30px auto;
+    border: none;
+    width: 80%;
+    height: 3px;
+    background-color: white;
+}
+
+
+
+.pesquisa{
+    width: 85%;
+    height: 100px;
+    margin: 100px auto 80px auto;
+    background-color: rgb(16, 16, 16, 0.6);
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px;
+}
+
+.div1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.div1 h3{
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 32px;
+    color: white;
+}
+
+.div1 img{
+    width: 100px;
+}
+
+.div2{
+    display: flex;
+}
+
+.div2 .campo{
+    background-color: rgba(255, 255, 255, 0.85);
+    border-color: rgba(255, 255, 255, 0.9);
+    border-radius: 25px;
+    width: 350px;
+    height: 45px;
+    margin-right: 20px;
+    padding-left: 15px;
+}
+
+.div2 button{
+    width: 100px;
+    height: 45px;
+    background-color: rgb(16, 16, 16);
+    border: 1px solid white;
+    border-radius: 25px;
+
+    font-family: monospace;
+    font-weight: bold;
+    color: white;
+}
+
+.div2 button:hover{
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer; 
+    transition: background-color 0.3s ease; 
+}
+
+.div2 img{
+    display: none;
+}
+
+
+.lista-informacoes{
+    margin: auto;
+
+    width: 100%;
+    height: 100%;
+    padding: 60px 130px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+
+.estilo-card{
+    width: 220px;
+    height: 300px;
+    background-color: rgba(16, 16, 16, 0.6);
+    border: 1px solid #FFE81F;
+    border-radius: 25px;
+
+    margin: 0px 10px 30px 10px;
+    padding: 18px;
+
+    font-family: monospace;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.estilo-card:hover{
+    transform: translateY(-20px);
+    box-shadow: 0px 10px 20px rgba(120, 120, 120, 0.7);
+}
+
+
+.estilo-card hr{
+    border: none;
+    height: 3px;
+    background-color: white;
+}
+
+.estilo-card h3{
+    font-size: 22px;
+    color: #FFE81F;
+}
+
+.estilo-card p{
+    font-size: 16px;
+    color: white;
+}
+
+
+.msg-erro{
+    width: 700px;
+    height: 70px;
+    background-color: rgba(16, 16, 16, 0.6);
+    border: 1px solid #FFE81F;
+    border-radius: 25px;
+
+    margin: 80px auto;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+}
+
+
+#mostrarMais{
+    width: 150px;
+    height: 40px;
+    margin: 40px auto 80px auto;
+    background-color: transparent;
+    border-radius: 20px;
+    border: 1px solid white;
+    color: white;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+#mostrarMais:hover{
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer; 
+    transition: background-color 0.3s ease; 
+}
+
+
+#modal .card-modal{
+    width: 80%;
+    height: 100%;
+    margin: auto;
+
+    border: 1px solid #FFE81F;
+    border-radius: 20px;
+    background-color: rgb(16, 16, 16);
+    color: white;
+}
+
+.card-modal h1{
+    font-family: 'StarWars2';
+}
+
+.card-modal .btn-close{
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.card-modal .modal-body{
+    font-family: monospace;
+    font-weight: bold;
+}
+
+
+
+footer{
+    background-color: rgb(16, 16, 16);
+    border-radius: 10px 10px 0px 0px;
+    padding: 20px 10px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    bottom: 0;
+}
+
+/*------------------------------------------------------------------*/
+
+@media (max-width: 1250px){
+    .pesquisa{
+        width: 95%;
+        justify-content: space-between;
+    }
+
+    .div1 h3{
+        font-size: 26px;
+    }
+
+    .div1 img{
+        width: 90px;
+    }
+
+    .div2 .campo{
+        border-radius: 15px;
+        width: 280px;
+        height: 40px;
+        margin-right: 10px;
+    }
+
+    .div2 button{
+        width: 75px;
+        height: 40px;
+        border-radius: 15px;
+    }
+}
+
+
+@media (max-width: 1000px){
+    #itens-menu #ulPrincipal{
+        align-items: flex-start; 
+        width: 90%; 
+        padding-left: 25px;
+        padding-bottom: 20px;
+        background-color: rgb(16, 16, 16); 
+    }
+
+    #itens-menu .nav-item{
+        margin-bottom: 0px; 
+    }
+
+}
+
+
+@media (max-width: 930px){
+    .msg-titulo{
+        margin-top: 70px;
+        font-size: 30px;
+    }
+
+    .tituloPagina{
+        font-size: 80px;
+    }
+
+    .hrMain{
+        margin: 0px auto 30px auto;
+    }
+
+    .pesquisa{
+        width: 100%;
+        height: 100px;
+        margin: 60px 0px 20px 0px;
+        justify-content: center;
+        background-color: transparent;
+    }
+
+    .div1{
+        display: none;
+    }
+
+    .div2{
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .div2 .campo{
+        border-radius: 15px;
+        width: 400px;
+        height: 40px;
+    }
+
+    .div2 button{
+        display: none;
+    }
+
+    .div2 img{
+        display: block;
+        width: 40px;
+        height: 40px;
+    }
+
+    .estilo-card{
+        margin: auto;
+        margin-bottom: 30px;
+    }
+}
+
+
+@media (max-width: 650px) {
+    #menu-principal{
+        padding: 0px 20px;
+    }
+
+    .msg-titulo{
+        margin-top: 70px;
+        font-size: 22px;
+    }
+
+    .tituloPagina{
+        text-align: center;
+        font-size: 50px;
+    }
+
+    .div2 .campo{
+        width: 350px;
+    }
+
+    .div2 img{
+        width: 30px;
+        height: 30px;
+    }
+
+    footer{
+        font-size: 15px;
+    }
+}
+
+
+@media (max-width: 450px) {
+    .iconeStarWars{
+        font-size: 24px;
+    }
+
+    .msg-titulo{
+        margin-top: 70px;
+        font-size: 20px;
+    }
+
+    .tituloPagina{
+        text-align: center;
+        font-size: 42px;
+        margin: 0px 10px;
+    }
+
+    .div2 .campo{
+        width: 250px;
+    }
+
+    .lista-informacoes{
+        padding: 10px;
+        justify-content: center;
+    }
+
+    footer{
+        font-size: 12px;
+    }
+}

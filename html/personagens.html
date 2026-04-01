@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styleExplorar.css">
+    <link rel="icon" href="../img/icone.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <title>Star Wars - Personagens</title>
+</head>
+<body>
+    <header>
+        <div id="menu-principal">
+
+            <nav class="navbar navbar-expand-lg navbar-dark">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#itens-menu" aria-controls="itens-menu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="itens-menu">
+                    <ul class="navbar-nav me-auto nav-underline" id="ulPrincipal">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./filmes.html">Filmes</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explorar</a>
+
+                            <ul class="dropdown-menu" id="ulExplorar">
+                                <li>
+                                    <a class="dropdown-item" href="./personagens.html">Personagens</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./especies.html">Espécies</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./naves.html">Naves</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./planetas.html">Planetas</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <h4 class="iconeStarWars">Star Wars</h4>
+        </div>
+
+
+        <div>
+            <h2 class="msg-titulo"> Descubra mais sobre os </h2>
+            <h1 class="tituloPagina"> Personagens </h1>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="pesquisa">
+            <div class="div1">
+                <h3>Heróis e vilões</h3>
+                <img src="../img/personagens.png" alt="Ícone personagens">
+            </div>
+
+            <div class="div2">
+                <input id="campoPersonagem" class="campo" type="search" placeholder=" Buscar personagem...">
+                <div id="buscaPersonagem">
+                    <button type="submit">Buscar</button>
+                    <img src="../img/lupa.png" alt="Ícone lupa">
+                </div>
+            </div>
+        </section>
+
+        <hr class="hrMain">
+
+        <section id="lista-personagens" class="lista-informacoes">
+            <!-- aqui aparecerá os cards dos personagens -->
+        </section>
+
+        <button id="mostrarMais">Mostrar Mais</button>
+
+        <!-- estrutura para exibir mais informações sobre o personagem selecionado pelo card -->
+        <div class="modal fade" id="modal" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content card-modal">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="modalLabel"></h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer>
+        <strong>&copy;Maria Luiza Martins Nunes - 2025</strong>
+    </footer>
+
+
+
+    <!------------------------------------------------------------------------->
+
+    <script src="../js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
