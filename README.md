@@ -16,9 +16,9 @@
 
 ## 📌 Sobre o Projeto
 
-O **Projeto Prático Star Wars** é uma aplicação front-end responsiva desenvolvida em **HTML5, CSS3, JavaScript (ES6+)** e **Bootstrap 5.3**, que consome os dados oficiais da **[SWAPI (The Star Wars API)](https://swapi.dev/)**.
+Este projeto foi desenvolvido para a disciplina **Desenvolvimento de Páginas Web** — **2º período de Análise e Desenvolvimento de Sistemas (ADS)** no **IFSP**.
 
-O projeto conta com navegação entre múltiplas páginas, busca dinâmica em tempo real, carregamento paginado ("Mostrar Mais"), modais com informações detalhadas e armazenamento local (`localStorage`) para evitar requisições repetidas à API.
+Feita com **HTML5, CSS3, JavaScript (ES6+)** e **Bootstrap 5.3**, a aplicação é responsiva e consome os dados oficiais da **[SWAPI (The Star Wars API)](https://swapi.dev/)**, oferecendo navegação entre múltiplas páginas, busca dinâmica em tempo real, carregamento paginado ("Mostrar Mais"), modais detalhados e armazenamento local (`localStorage`) para evitar requisições repetidas à API.
 
 ---
 
@@ -84,3 +84,9 @@ ProjetoPratico__StarWars/
 ## 👩‍💻 Desenvolvimento
 
 - **Maria Luiza Martins Nunes** · [GitHub](https://github.com/mariamartinsnunes)
+
+---
+
+<div align="center">
+  Desenvolvido para a disciplina Desenvolvimento de Páginas Web · 2º período de ADS (IFSP)
+</div>
